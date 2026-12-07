@@ -1,0 +1,38 @@
+{
+  "name": "dsh-after-agents-prompt",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "DeepSeek Harness 插件：在 AGENTS.md 基线之后紧跟插入一段可定制的 system-reminder prompt。",
+  "license": "MIT",
+  "exports": "./index.js",
+  "main": "./index.js",
+  "files": [
+    "index.js",
+    "prompt.md",
+    "prompt.example.md",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "agent-instructions",
+    "AGENTS.md",
+    "prompt",
+    "system-reminder",
+    "context"
+  ],
+  "engines": {
+    "node": ">=24.9.0"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

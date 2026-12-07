@@ -1,0 +1,7 @@
+# 在 AGENTS.md 基线之后注入自定义提示词。
+#
+# 只插入一行 host 插件；没有任何 Client / UI 部分。
+# 定制内容写在包目录的 prompt.md 里（空文件 = 不注入）。
+- insert:
+    - id: after-agents-prompt
+      name: 'dsh-after-agents-prompt'
